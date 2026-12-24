@@ -1,2 +1,3 @@
-# microduck-replica-packages
-奇奇萌软件更新包（仅安装包）
+# 奇奇萌软件更新包
+
+这里只放奇奇萌的软件更新包，不含源码。安装包在 [Releases](../../releases) 里，奇奇萌会自动从这里检查更新。
